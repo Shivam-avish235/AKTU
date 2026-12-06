@@ -1,14 +1,14 @@
 export const FOLDER = 'C:\\Users\\ACER\\Desktop\\BTECH 4th year\\'
 export const FOLDER_NOTE = 'The folders named AI and cc have swapped contents.'
 
-const F = 'In your folder'
+const F = 'Included in app'
 export const papers = [
-  { subject: 'CC', year: '2025-26', code: 'BCS071', marks: 70, file: 'AI/2025-26BCS071-CLOUD-COMPUTING.pdf', status: F },
-  { subject: 'CC', year: '2024-25', code: 'KCS713', marks: 100, file: 'AI/2024025_KCS713-CLOUD-COMPUTING.pdf', status: F },
-  { subject: 'CC', year: '2023-24', code: 'KCS713', marks: 100, file: 'AI/2023-24_KCS713-CLOUD-COMPUTING.pdf', status: F },
-  { subject: 'CC', year: '2022-23', code: 'KCS713', marks: 100, file: 'AI/2022-23_CLOUD-COMPUTING-KCS713.pdf', status: F },
-  { subject: 'CC', year: '2021-22', code: 'KCS713', marks: 100, file: 'AI/2021-22_CLOUD-COMPUTING-KCS-713.pdf', status: F },
-  { subject: 'AI', year: '2025-26', code: 'BCS701', marks: 70, file: 'cc/09b27e69-ab57-48c5-a74f-0b4fd4bd197a.pdf', status: F },
+  { subject: 'CC', year: '2025-26', code: 'BCS071', marks: 70, links: local('2025-26BCS071-CLOUD-COMPUTING.pdf'), status: F },
+  { subject: 'CC', year: '2024-25', code: 'KCS713', marks: 100, links: local('2024025_KCS713-CLOUD-COMPUTING.pdf'), status: F },
+  { subject: 'CC', year: '2023-24', code: 'KCS713', marks: 100, links: local('2023-24_KCS713-CLOUD-COMPUTING.pdf'), status: F },
+  { subject: 'CC', year: '2022-23', code: 'KCS713', marks: 100, links: local('2022-23_CLOUD-COMPUTING-KCS713.pdf'), status: F },
+  { subject: 'CC', year: '2021-22', code: 'KCS713', marks: 100, links: local('2021-22_CLOUD-COMPUTING-KCS-713.pdf'), status: F },
+  { subject: 'AI', year: '2025-26', code: 'BCS701', marks: 70, links: local('AI_2025-26_BCS701.pdf'), status: F },
   { subject: 'AI', year: '2024-25', code: 'KCS071', marks: 100, note: 'Not found (exam was held on 08-01-2025)', status: 'Missing' },
   { subject: 'AI', year: '2023-24', code: 'KCS071', marks: 100, links: [
     'https://jssaten.ac.in/assets/images/general/Question%20Paper/B.Tech.%207th%20Sem/2023-24/KCS071%20(1).pdf',

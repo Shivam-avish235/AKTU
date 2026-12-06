@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useStore } from '../store.jsx'
-import { papers, FOLDER, FOLDER_NOTE } from '../data/papers.js'
+import { papers } from '../data/papers.js'
 import { mocks, MOCK_LABEL } from '../data/mocks.js'
 import { SUBJECTS_ORDER } from './order.js'
 import { CODE_HISTORY, CODE_WARNING, DATA_GAPS, SUBJECT_COLORS, PAPER_PATTERN } from '../data/common.js'
@@ -33,8 +33,7 @@ function PaperTable() {
                       <td className="px-2 py-1.5">{p.code}</td>
                       <td className="px-2 py-1.5">{p.marks}</td>
                       <td className="break-all px-2 py-1.5">
-                        {p.file && <><span className="font-mono text-xs">{FOLDER + p.file.replaceAll('/', '\\')}</span><CopyBtn text={FOLDER + p.file.replaceAll('/', '\\')} /></>}
-                        {p.links && p.links.map((l, i) => <div key={l}><a className="text-sky-600 underline" href={l} target="_blank" rel="noreferrer noopener">{p.links.length > 1 ? `Part ${i + 1}` : 'Open paper'}: {l}</a></div>)}
+                        {p.links && p.links.map((l, i) => <div key={l}><a className="text-sky-600 underline" href={l} target="_blank" rel="noreferrer noopener">{p.links.length > 1 ? `Part ${i + 1}` : 'Open paper'}{l.startsWith('http') ? `: ${l}` : ' (PDF)'}</a></div>)}
                         {p.note && p.note}
                       </td>
                       <td className="px-2 py-1.5"><span className={`chip ${p.status === 'Missing' ? '!bg-red-100 !text-red-800' : ''}`}>{p.status}</span></td>
@@ -46,7 +45,7 @@ function PaperTable() {
           </section>
         )
       })}
-      <p className="muted text-sm">Local files are shown as paths because a browser app cannot open them. Folder: <span className="font-mono">{FOLDER}</span>. Note: {FOLDER_NOTE}</p>
+      <p className="muted text-sm">Papers marked "Included in app" open directly from this site. Other papers open on their original websites.</p>
     </div>
   )
 }
