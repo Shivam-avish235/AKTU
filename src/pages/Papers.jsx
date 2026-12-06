@@ -33,8 +33,9 @@ function PaperTable() {
                       <td className="px-2 py-1.5">{p.code}</td>
                       <td className="px-2 py-1.5">{p.marks}</td>
                       <td className="break-all px-2 py-1.5">
-                        {p.links && p.links.map((l, i) => <div key={l}><a className="text-sky-600 underline" href={l} target="_blank" rel="noreferrer noopener">{p.links.length > 1 ? `Part ${i + 1}` : 'Open paper'}{l.startsWith('http') ? `: ${l}` : ' (PDF)'}</a></div>)}
-                        {p.note && p.note}
+                        {p.note && <div>{p.note}</div>}
+                        {p.links && p.links.map((l, i) => <div key={l}><a className="text-sky-600 underline" href={l} target="_blank" rel="noreferrer noopener">{p.links.length > 1 ? `Part ${i + 1}` : p.note ? "Search" : "Open paper"}{l.startsWith('http') ? `: ${l}` : ' (PDF)'}</a></div>)}
+                        
                       </td>
                       <td className="px-2 py-1.5"><span className={`chip ${p.status === 'Missing' ? '!bg-red-100 !text-red-800' : ''}`}>{p.status}</span></td>
                     </tr>
