@@ -1,5 +1,6 @@
-export const FOLDER = 'C:\\Users\\ACER\\Desktop\\BTECH 4th year\\'
-export const FOLDER_NOTE = 'The folders named AI and cc have swapped contents.'
+// Papers from your folder are bundled with the app in public/papers/ and open directly.
+const BASE = import.meta.env.BASE_URL
+const local = (f) => [`${BASE}papers/${f}`]
 
 const F = 'Included in app'
 export const papers = [
